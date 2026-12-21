@@ -1,0 +1,885 @@
+{
+  "dataset": "data/latam-pii-v1.jsonl",
+  "documents": 3000,
+  "gold_spans": 4805,
+  "negatives": 3476,
+  "python": "3.13.18",
+  "systems": {
+    "tachar": {
+      "recall": 0.9286,
+      "recall_valid_only": 0.9674,
+      "precision": 0.9883,
+      "false_alarms_per_1000_docs": 17.7,
+      "negatives_flagged_rate": 0.0152,
+      "by_kind": {
+        "AR_CBU": {
+          "hidden": 156,
+          "total": 170,
+          "rate": 0.9176
+        },
+        "AR_CUIT": {
+          "hidden": 163,
+          "total": 173,
+          "rate": 0.9422
+        },
+        "AR_DNI": {
+          "hidden": 173,
+          "total": 173,
+          "rate": 1.0
+        },
+        "BR_CNPJ": {
+          "hidden": 239,
+          "total": 264,
+          "rate": 0.9053
+        },
+        "BR_CPF": {
+          "hidden": 225,
+          "total": 243,
+          "rate": 0.9259
+        },
+        "CARD": {
+          "hidden": 529,
+          "total": 563,
+          "rate": 0.9396
+        },
+        "CL_RUT": {
+          "hidden": 425,
+          "total": 485,
+          "rate": 0.8763
+        },
+        "CO_CC": {
+          "hidden": 113,
+          "total": 113,
+          "rate": 1.0
+        },
+        "CO_NIT": {
+          "hidden": 100,
+          "total": 108,
+          "rate": 0.9259
+        },
+        "EMAIL": {
+          "hidden": 789,
+          "total": 789,
+          "rate": 1.0
+        },
+        "MX_CLABE": {
+          "hidden": 145,
+          "total": 153,
+          "rate": 0.9477
+        },
+        "MX_CURP": {
+          "hidden": 133,
+          "total": 146,
+          "rate": 0.911
+        },
+        "MX_RFC": {
+          "hidden": 155,
+          "total": 155,
+          "rate": 1.0
+        },
+        "PE_DNI": {
+          "hidden": 129,
+          "total": 129,
+          "rate": 1.0
+        },
+        "PE_RUC": {
+          "hidden": 117,
+          "total": 123,
+          "rate": 0.9512
+        },
+        "PHONE": {
+          "hidden": 671,
+          "total": 788,
+          "rate": 0.8515
+        },
+        "UY_CI": {
+          "hidden": 200,
+          "total": 230,
+          "rate": 0.8696
+        }
+      },
+      "by_variant": {
+        "typo": {
+          "hidden": 13,
+          "total": 206,
+          "rate": 0.0631
+        },
+        "valid": {
+          "hidden": 4449,
+          "total": 4599,
+          "rate": 0.9674
+        }
+      },
+      "by_keyword": {
+        "with keyword": {
+          "hidden": 3378,
+          "total": 3618,
+          "rate": 0.9337
+        },
+        "without keyword": {
+          "hidden": 1084,
+          "total": 1187,
+          "rate": 0.9132
+        }
+      },
+      "by_country": {
+        "AR": {
+          "hidden": 852,
+          "total": 896,
+          "rate": 0.9509
+        },
+        "BR": {
+          "hidden": 871,
+          "total": 923,
+          "rate": 0.9437
+        },
+        "CL": {
+          "hidden": 783,
+          "total": 867,
+          "rate": 0.9031
+        },
+        "CO": {
+          "hidden": 400,
+          "total": 421,
+          "rate": 0.9501
+        },
+        "MX": {
+          "hidden": 808,
+          "total": 846,
+          "rate": 0.9551
+        },
+        "PE": {
+          "hidden": 392,
+          "total": 429,
+          "rate": 0.9138
+        },
+        "UY": {
+          "hidden": 356,
+          "total": 423,
+          "rate": 0.8416
+        }
+      },
+      "negatives": {
+        "batch number": {
+          "hidden": 9,
+          "total": 260,
+          "rate": 0.0346
+        },
+        "date": {
+          "hidden": 0,
+          "total": 289,
+          "rate": 0.0
+        },
+        "invoice number": {
+          "hidden": 0,
+          "total": 300,
+          "rate": 0.0
+        },
+        "order number": {
+          "hidden": 4,
+          "total": 259,
+          "rate": 0.0154
+        },
+        "postal code": {
+          "hidden": 0,
+          "total": 297,
+          "rate": 0.0
+        },
+        "price": {
+          "hidden": 17,
+          "total": 297,
+          "rate": 0.0572
+        },
+        "quantity": {
+          "hidden": 4,
+          "total": 268,
+          "rate": 0.0149
+        },
+        "sku": {
+          "hidden": 0,
+          "total": 316,
+          "rate": 0.0
+        },
+        "ticket number": {
+          "hidden": 19,
+          "total": 291,
+          "rate": 0.0653
+        },
+        "time": {
+          "hidden": 0,
+          "total": 292,
+          "rate": 0.0
+        },
+        "tracking code": {
+          "hidden": 0,
+          "total": 313,
+          "rate": 0.0
+        },
+        "version": {
+          "hidden": 0,
+          "total": 294,
+          "rate": 0.0
+        }
+      },
+      "version": "0.1.0",
+      "docs_per_second": 9548.5
+    },
+    "presidio": {
+      "recall": 0.4499,
+      "recall_valid_only": 0.4658,
+      "precision": 0.9035,
+      "false_alarms_per_1000_docs": 78.7,
+      "negatives_flagged_rate": 0.0713,
+      "by_kind": {
+        "AR_CBU": {
+          "hidden": 0,
+          "total": 170,
+          "rate": 0.0
+        },
+        "AR_CUIT": {
+          "hidden": 33,
+          "total": 173,
+          "rate": 0.1908
+        },
+        "AR_DNI": {
+          "hidden": 4,
+          "total": 173,
+          "rate": 0.0231
+        },
+        "BR_CNPJ": {
+          "hidden": 11,
+          "total": 264,
+          "rate": 0.0417
+        },
+        "BR_CPF": {
+          "hidden": 57,
+          "total": 243,
+          "rate": 0.2346
+        },
+        "CARD": {
+          "hidden": 530,
+          "total": 563,
+          "rate": 0.9414
+        },
+        "CL_RUT": {
+          "hidden": 11,
+          "total": 485,
+          "rate": 0.0227
+        },
+        "CO_CC": {
+          "hidden": 5,
+          "total": 113,
+          "rate": 0.0442
+        },
+        "CO_NIT": {
+          "hidden": 107,
+          "total": 108,
+          "rate": 0.9907
+        },
+        "EMAIL": {
+          "hidden": 789,
+          "total": 789,
+          "rate": 1.0
+        },
+        "MX_CLABE": {
+          "hidden": 1,
+          "total": 153,
+          "rate": 0.0065
+        },
+        "MX_CURP": {
+          "hidden": 0,
+          "total": 146,
+          "rate": 0.0
+        },
+        "MX_RFC": {
+          "hidden": 0,
+          "total": 155,
+          "rate": 0.0
+        },
+        "PE_DNI": {
+          "hidden": 3,
+          "total": 129,
+          "rate": 0.0233
+        },
+        "PE_RUC": {
+          "hidden": 0,
+          "total": 123,
+          "rate": 0.0
+        },
+        "PHONE": {
+          "hidden": 606,
+          "total": 788,
+          "rate": 0.769
+        },
+        "UY_CI": {
+          "hidden": 5,
+          "total": 230,
+          "rate": 0.0217
+        }
+      },
+      "by_variant": {
+        "typo": {
+          "hidden": 20,
+          "total": 206,
+          "rate": 0.0971
+        },
+        "valid": {
+          "hidden": 2142,
+          "total": 4599,
+          "rate": 0.4658
+        }
+      },
+      "by_keyword": {
+        "with keyword": {
+          "hidden": 1580,
+          "total": 3618,
+          "rate": 0.4367
+        },
+        "without keyword": {
+          "hidden": 582,
+          "total": 1187,
+          "rate": 0.4903
+        }
+      },
+      "by_country": {
+        "AR": {
+          "hidden": 371,
+          "total": 896,
+          "rate": 0.4141
+        },
+        "BR": {
+          "hidden": 475,
+          "total": 923,
+          "rate": 0.5146
+        },
+        "CL": {
+          "hidden": 306,
+          "total": 867,
+          "rate": 0.3529
+        },
+        "CO": {
+          "hidden": 291,
+          "total": 421,
+          "rate": 0.6912
+        },
+        "MX": {
+          "hidden": 382,
+          "total": 846,
+          "rate": 0.4515
+        },
+        "PE": {
+          "hidden": 149,
+          "total": 429,
+          "rate": 0.3473
+        },
+        "UY": {
+          "hidden": 188,
+          "total": 423,
+          "rate": 0.4444
+        }
+      },
+      "negatives": {
+        "batch number": {
+          "hidden": 59,
+          "total": 260,
+          "rate": 0.2269
+        },
+        "date": {
+          "hidden": 35,
+          "total": 289,
+          "rate": 0.1211
+        },
+        "invoice number": {
+          "hidden": 0,
+          "total": 300,
+          "rate": 0.0
+        },
+        "order number": {
+          "hidden": 66,
+          "total": 259,
+          "rate": 0.2548
+        },
+        "postal code": {
+          "hidden": 10,
+          "total": 297,
+          "rate": 0.0337
+        },
+        "price": {
+          "hidden": 1,
+          "total": 297,
+          "rate": 0.0034
+        },
+        "quantity": {
+          "hidden": 5,
+          "total": 268,
+          "rate": 0.0187
+        },
+        "sku": {
+          "hidden": 10,
+          "total": 316,
+          "rate": 0.0316
+        },
+        "ticket number": {
+          "hidden": 28,
+          "total": 291,
+          "rate": 0.0962
+        },
+        "time": {
+          "hidden": 12,
+          "total": 292,
+          "rate": 0.0411
+        },
+        "tracking code": {
+          "hidden": 22,
+          "total": 313,
+          "rate": 0.0703
+        },
+        "version": {
+          "hidden": 0,
+          "total": 294,
+          "rate": 0.0
+        }
+      },
+      "version": "2.2.366",
+      "docs_per_second": 522.6
+    },
+    "stdnum-scan": {
+      "recall": 0.6089,
+      "recall_valid_only": 0.6304,
+      "precision": 0.9539,
+      "false_alarms_per_1000_docs": 48.0,
+      "negatives_flagged_rate": 0.0414,
+      "by_kind": {
+        "AR_CBU": {
+          "hidden": 156,
+          "total": 170,
+          "rate": 0.9176
+        },
+        "AR_CUIT": {
+          "hidden": 164,
+          "total": 173,
+          "rate": 0.948
+        },
+        "AR_DNI": {
+          "hidden": 26,
+          "total": 173,
+          "rate": 0.1503
+        },
+        "BR_CNPJ": {
+          "hidden": 243,
+          "total": 264,
+          "rate": 0.9205
+        },
+        "BR_CPF": {
+          "hidden": 228,
+          "total": 243,
+          "rate": 0.9383
+        },
+        "CARD": {
+          "hidden": 261,
+          "total": 563,
+          "rate": 0.4636
+        },
+        "CL_RUT": {
+          "hidden": 441,
+          "total": 485,
+          "rate": 0.9093
+        },
+        "CO_CC": {
+          "hidden": 18,
+          "total": 113,
+          "rate": 0.1593
+        },
+        "CO_NIT": {
+          "hidden": 100,
+          "total": 108,
+          "rate": 0.9259
+        },
+        "EMAIL": {
+          "hidden": 789,
+          "total": 789,
+          "rate": 1.0
+        },
+        "MX_CLABE": {
+          "hidden": 16,
+          "total": 153,
+          "rate": 0.1046
+        },
+        "MX_CURP": {
+          "hidden": 133,
+          "total": 146,
+          "rate": 0.911
+        },
+        "MX_RFC": {
+          "hidden": 155,
+          "total": 155,
+          "rate": 1.0
+        },
+        "PE_DNI": {
+          "hidden": 32,
+          "total": 129,
+          "rate": 0.2481
+        },
+        "PE_RUC": {
+          "hidden": 118,
+          "total": 123,
+          "rate": 0.9593
+        },
+        "PHONE": {
+          "hidden": 0,
+          "total": 788,
+          "rate": 0.0
+        },
+        "UY_CI": {
+          "hidden": 46,
+          "total": 230,
+          "rate": 0.2
+        }
+      },
+      "by_variant": {
+        "typo": {
+          "hidden": 27,
+          "total": 206,
+          "rate": 0.1311
+        },
+        "valid": {
+          "hidden": 2899,
+          "total": 4599,
+          "rate": 0.6304
+        }
+      },
+      "by_keyword": {
+        "with keyword": {
+          "hidden": 2132,
+          "total": 3618,
+          "rate": 0.5893
+        },
+        "without keyword": {
+          "hidden": 794,
+          "total": 1187,
+          "rate": 0.6689
+        }
+      },
+      "by_country": {
+        "AR": {
+          "hidden": 530,
+          "total": 896,
+          "rate": 0.5915
+        },
+        "BR": {
+          "hidden": 683,
+          "total": 923,
+          "rate": 0.74
+        },
+        "CL": {
+          "hidden": 632,
+          "total": 867,
+          "rate": 0.729
+        },
+        "CO": {
+          "hidden": 208,
+          "total": 421,
+          "rate": 0.4941
+        },
+        "MX": {
+          "hidden": 497,
+          "total": 846,
+          "rate": 0.5875
+        },
+        "PE": {
+          "hidden": 235,
+          "total": 429,
+          "rate": 0.5478
+        },
+        "UY": {
+          "hidden": 141,
+          "total": 423,
+          "rate": 0.3333
+        }
+      },
+      "negatives": {
+        "batch number": {
+          "hidden": 26,
+          "total": 260,
+          "rate": 0.1
+        },
+        "date": {
+          "hidden": 36,
+          "total": 289,
+          "rate": 0.1246
+        },
+        "invoice number": {
+          "hidden": 0,
+          "total": 300,
+          "rate": 0.0
+        },
+        "order number": {
+          "hidden": 19,
+          "total": 259,
+          "rate": 0.0734
+        },
+        "postal code": {
+          "hidden": 9,
+          "total": 297,
+          "rate": 0.0303
+        },
+        "price": {
+          "hidden": 0,
+          "total": 297,
+          "rate": 0.0
+        },
+        "quantity": {
+          "hidden": 0,
+          "total": 268,
+          "rate": 0.0
+        },
+        "sku": {
+          "hidden": 0,
+          "total": 316,
+          "rate": 0.0
+        },
+        "ticket number": {
+          "hidden": 54,
+          "total": 291,
+          "rate": 0.1856
+        },
+        "time": {
+          "hidden": 0,
+          "total": 292,
+          "rate": 0.0
+        },
+        "tracking code": {
+          "hidden": 0,
+          "total": 313,
+          "rate": 0.0
+        },
+        "version": {
+          "hidden": 0,
+          "total": 294,
+          "rate": 0.0
+        }
+      },
+      "version": "2.2",
+      "docs_per_second": 9301.9
+    },
+    "naive-regex": {
+      "recall": 0.8629,
+      "recall_valid_only": 0.8595,
+      "precision": 0.7069,
+      "false_alarms_per_1000_docs": 1076.7,
+      "negatives_flagged_rate": 0.4882,
+      "by_kind": {
+        "AR_CBU": {
+          "hidden": 170,
+          "total": 170,
+          "rate": 1.0
+        },
+        "AR_CUIT": {
+          "hidden": 173,
+          "total": 173,
+          "rate": 1.0
+        },
+        "AR_DNI": {
+          "hidden": 173,
+          "total": 173,
+          "rate": 1.0
+        },
+        "BR_CNPJ": {
+          "hidden": 198,
+          "total": 264,
+          "rate": 0.75
+        },
+        "BR_CPF": {
+          "hidden": 243,
+          "total": 243,
+          "rate": 1.0
+        },
+        "CARD": {
+          "hidden": 563,
+          "total": 563,
+          "rate": 1.0
+        },
+        "CL_RUT": {
+          "hidden": 485,
+          "total": 485,
+          "rate": 1.0
+        },
+        "CO_CC": {
+          "hidden": 60,
+          "total": 113,
+          "rate": 0.531
+        },
+        "CO_NIT": {
+          "hidden": 0,
+          "total": 108,
+          "rate": 0.0
+        },
+        "EMAIL": {
+          "hidden": 789,
+          "total": 789,
+          "rate": 1.0
+        },
+        "MX_CLABE": {
+          "hidden": 153,
+          "total": 153,
+          "rate": 1.0
+        },
+        "MX_CURP": {
+          "hidden": 146,
+          "total": 146,
+          "rate": 1.0
+        },
+        "MX_RFC": {
+          "hidden": 155,
+          "total": 155,
+          "rate": 1.0
+        },
+        "PE_DNI": {
+          "hidden": 129,
+          "total": 129,
+          "rate": 1.0
+        },
+        "PE_RUC": {
+          "hidden": 123,
+          "total": 123,
+          "rate": 1.0
+        },
+        "PHONE": {
+          "hidden": 356,
+          "total": 788,
+          "rate": 0.4518
+        },
+        "UY_CI": {
+          "hidden": 230,
+          "total": 230,
+          "rate": 1.0
+        }
+      },
+      "by_variant": {
+        "typo": {
+          "hidden": 193,
+          "total": 206,
+          "rate": 0.9369
+        },
+        "valid": {
+          "hidden": 3953,
+          "total": 4599,
+          "rate": 0.8595
+        }
+      },
+      "by_keyword": {
+        "with keyword": {
+          "hidden": 3138,
+          "total": 3618,
+          "rate": 0.8673
+        },
+        "without keyword": {
+          "hidden": 1008,
+          "total": 1187,
+          "rate": 0.8492
+        }
+      },
+      "by_country": {
+        "AR": {
+          "hidden": 749,
+          "total": 896,
+          "rate": 0.8359
+        },
+        "BR": {
+          "hidden": 773,
+          "total": 923,
+          "rate": 0.8375
+        },
+        "CL": {
+          "hidden": 726,
+          "total": 867,
+          "rate": 0.8374
+        },
+        "CO": {
+          "hidden": 260,
+          "total": 421,
+          "rate": 0.6176
+        },
+        "MX": {
+          "hidden": 786,
+          "total": 846,
+          "rate": 0.9291
+        },
+        "PE": {
+          "hidden": 429,
+          "total": 429,
+          "rate": 1.0
+        },
+        "UY": {
+          "hidden": 423,
+          "total": 423,
+          "rate": 1.0
+        }
+      },
+      "negatives": {
+        "batch number": {
+          "hidden": 260,
+          "total": 260,
+          "rate": 1.0
+        },
+        "date": {
+          "hidden": 0,
+          "total": 289,
+          "rate": 0.0
+        },
+        "invoice number": {
+          "hidden": 300,
+          "total": 300,
+          "rate": 1.0
+        },
+        "order number": {
+          "hidden": 221,
+          "total": 259,
+          "rate": 0.8533
+        },
+        "postal code": {
+          "hidden": 46,
+          "total": 297,
+          "rate": 0.1549
+        },
+        "price": {
+          "hidden": 266,
+          "total": 297,
+          "rate": 0.8956
+        },
+        "quantity": {
+          "hidden": 0,
+          "total": 268,
+          "rate": 0.0
+        },
+        "sku": {
+          "hidden": 0,
+          "total": 316,
+          "rate": 0.0
+        },
+        "ticket number": {
+          "hidden": 291,
+          "total": 291,
+          "rate": 1.0
+        },
+        "time": {
+          "hidden": 0,
+          "total": 292,
+          "rate": 0.0
+        },
+        "tracking code": {
+          "hidden": 313,
+          "total": 313,
+          "rate": 1.0
+        },
+        "version": {
+          "hidden": 0,
+          "total": 294,
+          "rate": 0.0
+        }
+      },
+      "version": "1",
+      "docs_per_second": 26439.2
+    }
+  }
+}
