@@ -1,0 +1,14 @@
+name: Dataset problem
+description: A label is wrong, a format is missing, or a template is unrealistic.
+labels: [dataset]
+body:
+  - type: input
+    id: doc
+    attributes:
+      label: Document id (for example cl-00012)
+  - type: textarea
+    id: problem
+    attributes:
+      label: What is wrong and what it should be
+    validations:
+      required: true

@@ -1,0 +1,6 @@
+python-stdnum==2.2
+presidio-analyzer==2.2.366
+spacy>=3.7,<4
+matplotlib>=3.8
+pytest>=8
+tachar @ git+https://github.com/victorbarrera1/tachar@5a564729abfc9d10f10fcbe6fb2dd076b479a151

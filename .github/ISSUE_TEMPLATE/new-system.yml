@@ -1,0 +1,14 @@
+name: Add a system
+description: Propose a tool or configuration to benchmark.
+labels: [new system]
+body:
+  - type: input
+    id: name
+    attributes:
+      label: Tool and version
+    validations:
+      required: true
+  - type: textarea
+    id: config
+    attributes:
+      label: How should it be configured?
