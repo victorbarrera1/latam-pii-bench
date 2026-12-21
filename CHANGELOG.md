@@ -5,6 +5,12 @@ Dataset versions change only when the data changes; results can be re-run on any
 
 ## [Unreleased]
 
+## [1.0.1] - 2026-12-21
+
+### Fixed
+- Tests now find the `bench` package without installing it.
+- Git keeps the dataset byte for byte on Windows, so its checksum matches the card.
+
 ## [1.0.0] - 2026-12-21
 
 ### Added
@@ -14,5 +20,6 @@ Dataset versions change only when the data changes; results can be re-run on any
 - Scoring for fully hidden values, typos, keyword presence, look-alikes and speed.
 - Results for 21 December 2026 and three charts.
 
-[Unreleased]: https://github.com/victorbarrera1/latam-pii-bench/compare/v1.0.0...HEAD
+[Unreleased]: https://github.com/victorbarrera1/latam-pii-bench/compare/v1.0.1...HEAD
+[1.0.1]: https://github.com/victorbarrera1/latam-pii-bench/compare/v1.0.0...v1.0.1
 [1.0.0]: https://github.com/victorbarrera1/latam-pii-bench/releases/tag/v1.0.0
