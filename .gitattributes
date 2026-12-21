@@ -1,0 +1,2 @@
+# Keep the dataset byte for byte on every OS, so its SHA-256 matches the card.
+data/*.jsonl -text
