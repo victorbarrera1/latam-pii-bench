@@ -1,6 +1,6 @@
 [project]
 name = "latam-pii-bench"
-version = "1.0.0"
+version = "1.0.1"
 description = "Benchmark of PII detection for Latin American identifiers in Spanish and Portuguese text."
 requires-python = ">=3.10"
 license = "MIT"
